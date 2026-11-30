@@ -7701,3 +7701,4 @@ ts_utc,ts_local,weekday,dow,hour,minute,occupancy_pct,status
 2026-11-30T11:45:43Z,2026-11-30 13:45:43,Monday,0,13,45,22,ok
 2026-11-30T12:01:18Z,2026-11-30 14:01:18,Monday,0,14,1,,http_error:URLError
 2026-11-30T12:15:51Z,2026-11-30 14:15:51,Monday,0,14,15,23,ok
+2026-11-30T12:23:13Z,2026-11-30 14:23:13,Monday,0,14,23,23,ok
