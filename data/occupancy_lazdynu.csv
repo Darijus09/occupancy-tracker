@@ -8079,3 +8079,4 @@ ts_utc,ts_local,weekday,dow,hour,minute,occupancy_pct,status
 2026-12-04T09:15:39Z,2026-12-04 11:15:39,Friday,4,11,15,15,ok
 2026-12-04T09:30:53Z,2026-12-04 11:30:53,Friday,4,11,30,16,ok
 2026-12-04T09:45:45Z,2026-12-04 11:45:45,Friday,4,11,45,,http_error:URLError
+2026-12-04T09:47:15Z,2026-12-04 11:47:15,Friday,4,11,47,18,ok
