@@ -8346,3 +8346,4 @@ ts_utc,ts_local,weekday,dow,hour,minute,occupancy_pct,status
 2026-12-07T01:45:38Z,2026-12-07 03:45:38,Monday,0,3,45,0,ok
 2026-12-07T02:01:03Z,2026-12-07 04:01:03,Monday,0,4,1,,http_error:TimeoutError
 2026-12-07T02:15:37Z,2026-12-07 04:15:37,Monday,0,4,15,0,ok
+2026-12-07T02:30:57Z,2026-12-07 04:30:57,Monday,0,4,30,0,ok
