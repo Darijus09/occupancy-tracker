@@ -8378,3 +8378,4 @@ ts_utc,ts_local,weekday,dow,hour,minute,occupancy_pct,status
 2026-12-07T09:31:05Z,2026-12-07 11:31:05,Monday,0,11,31,,http_error:TimeoutError
 2026-12-07T09:45:39Z,2026-12-07 11:45:39,Monday,0,11,45,26,ok
 2026-12-07T10:01:08Z,2026-12-07 12:01:08,Monday,0,12,1,28,ok
+2026-12-07T10:15:39Z,2026-12-07 12:15:39,Monday,0,12,15,28,ok
