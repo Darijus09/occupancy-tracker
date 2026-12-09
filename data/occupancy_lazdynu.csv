@@ -8622,3 +8622,4 @@ ts_utc,ts_local,weekday,dow,hour,minute,occupancy_pct,status
 2026-12-09T21:30:54Z,2026-12-09 23:30:54,Wednesday,2,23,30,0,ok
 2026-12-09T21:45:43Z,2026-12-09 23:45:43,Wednesday,2,23,45,0,ok
 2026-12-09T22:01:05Z,2026-12-10 00:01:05,Thursday,3,0,1,0,ok
+2026-12-09T22:15:48Z,2026-12-10 00:15:48,Thursday,3,0,15,0,ok
