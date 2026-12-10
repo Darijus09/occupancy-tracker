@@ -8680,3 +8680,4 @@ ts_utc,ts_local,weekday,dow,hour,minute,occupancy_pct,status
 2026-12-10T12:01:16Z,2026-12-10 14:01:16,Thursday,3,14,1,21,ok
 2026-12-10T12:15:43Z,2026-12-10 14:15:43,Thursday,3,14,15,20,ok
 2026-12-10T12:30:58Z,2026-12-10 14:30:58,Thursday,3,14,30,22,ok
+2026-12-10T12:45:44Z,2026-12-10 14:45:44,Thursday,3,14,45,,http_error:URLError
