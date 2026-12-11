@@ -8751,3 +8751,4 @@ ts_utc,ts_local,weekday,dow,hour,minute,occupancy_pct,status
 2026-12-11T05:30:59Z,2026-12-11 07:30:59,Friday,4,7,30,,http_error:URLError
 2026-12-11T05:45:38Z,2026-12-11 07:45:38,Friday,4,7,45,,http_error:URLError
 2026-12-11T06:01:04Z,2026-12-11 08:01:04,Friday,4,8,1,13,ok
+2026-12-11T06:15:42Z,2026-12-11 08:15:42,Friday,4,8,15,14,ok
