@@ -8738,3 +8738,4 @@ ts_utc,ts_local,weekday,dow,hour,minute,occupancy_pct,status
 2026-12-11T02:15:45Z,2026-12-11 04:15:45,Friday,4,4,15,0,ok
 2026-12-11T02:30:57Z,2026-12-11 04:30:57,Friday,4,4,30,,http_error:URLError
 2026-12-11T02:45:41Z,2026-12-11 04:45:41,Friday,4,4,45,0,ok
+2026-12-11T03:01:07Z,2026-12-11 05:01:07,Friday,4,5,1,0,ok
