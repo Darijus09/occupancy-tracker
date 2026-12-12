@@ -8829,3 +8829,4 @@ ts_utc,ts_local,weekday,dow,hour,minute,occupancy_pct,status
 2026-12-12T00:45:43Z,2026-12-12 02:45:43,Saturday,5,2,45,,http_error:URLError
 2026-12-12T01:01:07Z,2026-12-12 03:01:07,Saturday,5,3,1,0,ok
 2026-12-12T01:15:36Z,2026-12-12 03:15:36,Saturday,5,3,15,0,ok
+2026-12-12T01:30:50Z,2026-12-12 03:30:50,Saturday,5,3,30,0,ok
