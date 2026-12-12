@@ -8851,3 +8851,4 @@ ts_utc,ts_local,weekday,dow,hour,minute,occupancy_pct,status
 2026-12-12T06:01:02Z,2026-12-12 08:01:02,Saturday,5,8,1,1,ok
 2026-12-12T06:15:42Z,2026-12-12 08:15:42,Saturday,5,8,15,10,ok
 2026-12-12T06:30:54Z,2026-12-12 08:30:54,Saturday,5,8,30,15,ok
+2026-12-12T06:45:40Z,2026-12-12 08:45:40,Saturday,5,8,45,17,ok
