@@ -8951,3 +8951,4 @@ ts_utc,ts_local,weekday,dow,hour,minute,occupancy_pct,status
 2026-12-13T06:45:42Z,2026-12-13 08:45:42,Sunday,6,8,45,10,ok
 2026-12-13T07:01:14Z,2026-12-13 09:01:14,Sunday,6,9,1,12,ok
 2026-12-13T07:15:47Z,2026-12-13 09:15:47,Sunday,6,9,15,,http_error:URLError
+2026-12-13T07:30:58Z,2026-12-13 09:30:58,Sunday,6,9,30,13,ok
