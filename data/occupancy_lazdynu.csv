@@ -9015,3 +9015,4 @@ ts_utc,ts_local,weekday,dow,hour,minute,occupancy_pct,status
 2026-12-17T23:47:41Z,2026-12-18 01:47:41,Friday,4,1,47,,http_error:URLError
 2026-12-18T02:47:42Z,2026-12-18 04:47:42,Friday,4,4,47,,http_error:URLError
 2026-12-18T08:53:28Z,2026-12-18 10:53:28,Friday,4,10,53,16,ok
+2026-12-18T15:40:48Z,2026-12-18 17:40:48,Friday,4,17,40,33,ok
